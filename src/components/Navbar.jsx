@@ -137,8 +137,10 @@ export default function Navbar() {
       >
         <a
           href="/"
-          className="shrink-0 text-xl font-extrabold tracking-tight text-white"
-          aria-label="Synergy Travels home"
+className={[
+  'shrink-0 text-xl font-extrabold tracking-tight transition-colors duration-300',
+  isScrolled ? 'text-slate-950' : 'text-white',
+].join(' ')}          aria-label="Synergy Travels home"
         >
           Synergy
           <span className={isScrolled ? 'text-blue-600' : 'text-blue-400'}>
